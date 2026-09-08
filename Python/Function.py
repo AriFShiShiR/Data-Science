@@ -33,7 +33,7 @@ factorial(5)
 print("Recurtion:")
 
 def show(n):
-    if (n==0):
+    if n==0:
         return
     print(n)
     show(n-1)
@@ -43,7 +43,7 @@ show(5)
 #factorial using recurtion
 
 def factorial(n):
-    if (n==1 or n==0):
+    if n==1 or n==0:
         return 1
     return factorial(n-1)*n
 
